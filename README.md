@@ -19,4 +19,4 @@ das einen humorvollen Dialog zwischen einem Bot und einem Recruiter simuliert.
 Im Terminal:
 
 ```bash
-python bot.py
+python my_bot.py
